@@ -1,0 +1,28 @@
+﻿# ---- Node / Frontend ----
+node_modules/
+dist/
+.vite/
+*.log
+
+# ---- Java / Spring Boot ----
+target/
+*.iml
+*.class
+*.jar
+*.war
+*.ear
+
+# ---- OS / IDE ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- Python (por si usas scripts) ----
+venv/
+__pycache__/
+*.pyc
+
+# ---- Env / Secrets ----
+.env
+.env.*
